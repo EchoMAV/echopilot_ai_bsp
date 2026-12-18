@@ -1,0 +1,11 @@
+# HW Definition for EchoMAV EchoPilot AI R1: ArduPilot 4.5.x and 4.6.x
+# install_ardupilot.sh installs this file as hwdef.dat for these releases.
+# The board definition is in hwdef-common.dat.
+include hwdef-common.dat
+
+# probe external I2C compasses (AP_COMPASS_PROBING_ENABLED from 4.7 on)
+define HAL_PROBE_EXTERNAL_I2C_COMPASSES
+
+# baros (driver named MS5611 from 4.7 on)
+BARO MS56XX SPI:ms5611
+BARO MS56XX SPI:ms5611_2
