@@ -165,6 +165,10 @@
  */
 #define GPIO_HEATER_OUTPUT   /* PA7  T14CH1 */ (GPIO_OUTPUT|GPIO_PUSHPULL|GPIO_SPEED_2MHz|GPIO_OUTPUT_CLEAR|GPIO_PORTA|GPIO_PIN7)
 #define HEATER_OUTPUT_EN(on_true)              px4_arch_gpiowrite(GPIO_HEATER_OUTPUT, (on_true))
+/* PX4 1.18 and later number the heaters (HEATER_NUM, GPIO_HEATER1_OUTPUT) */
+#define HEATER_NUM 1
+#define GPIO_HEATER1_OUTPUT GPIO_HEATER_OUTPUT
+#define HEATER1_OUTPUT_EN(on_true) px4_arch_gpiowrite(GPIO_HEATER1_OUTPUT, (on_true))
 
 /* PWM
  */
